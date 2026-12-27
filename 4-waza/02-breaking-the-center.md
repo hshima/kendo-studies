@@ -19,18 +19,9 @@ This is the view from your side. See [omote and ura](../2-basics/02-kamae-and-gr
 | 表 (おもて - Omote) | From your right to your left | Your left (their right) | Men |
 | 裏 (うら - Ura) | From your left to your right | Your right (their left) | Kote and men |
 
-```
-                    [ Opponent ]
-   their right side      |      their left side
-   (the right kote)      |
-                         |
-  YOUR LEFT  <-----------+----------->  YOUR RIGHT
-                         |
-   an omote sweep        |        an ura sweep
-   sends it here         |        sends it here
-                         |
-                      [ You ]
-```
+![Seen from above: an omote sweep sends their shinai to your left, an ura sweep sends it to your right.](../img/kendo-waza/omote-ura-sweep.svg)
+
+*The dashed line shows their shinai before the sweep. Diagram made with AI (Claude).*
 
 ### Choose by the opponent
 

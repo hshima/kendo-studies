@@ -2,6 +2,12 @@
 
 Personal study notes about 剣道 (けんどう - Kendō). Each chapter answers one question. Read the chapters in order: each one uses ideas from the chapters before it.
 
+## About these notes
+
+I write these notes with the help of AI tools. My aim is to improve my own knowledge of kendo and to share what I learn.
+
+**I am a student. I am not an authority on kendo, and these notes are not official teaching material.** They can contain errors, from me or from the AI. Always follow your sensei, and check the [sources](sources.md). Corrections are welcome.
+
 ## Chapters
 
 | Chapter | Question | Status |

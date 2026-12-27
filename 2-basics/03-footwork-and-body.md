@@ -14,51 +14,22 @@ Your feet control the distance, start the strike and keep your balance after it.
 
 ```mermaid
 graph TD
-    %% Global Styling
-    classDef foundation fill:#efebe9,stroke:#5d4037,stroke-width:2px,color:#3e2723;
-    classDef locomotion fill:#e1f5fe,stroke:#03a9f4,stroke-width:2px,color:#01579b;
-    classDef execution fill:#ffebee,stroke:#ef5350,stroke-width:2px,color:#b71c1c;
-    classDef warning fill:#fff3e0,stroke:#ffb74d,stroke-width:2px,color:#e65100;
+    classDef base fill:#eef1f4,stroke:#6b7785,color:#1f2933
+    classDef step fill:#f3f7fd,stroke:#1d5fbf,color:#1f2933
+    classDef strike fill:#f3faf6,stroke:#1b7f4b,stroke-width:2px,color:#1f2933
+    classDef fault fill:#fdf5f4,stroke:#b3261e,color:#1f2933
 
-    %% 1. FOUNDATION LEVEL
-    Suri["すり足 - Suri-ashi<br>(The Sliding Foundation)"]
-    class Suri foundation;
+    Suri["すり足 Suri-ashi<br>Slide near the floor"]:::base
+    Okuri["送り足 Okuri-ashi<br>Normal step"]:::step
+    Ayumi["歩み足 Ayumi-ashi<br>Walking step"]:::step
+    Tsugi["継ぎ足 Tsugi-ashi<br>Left foot comes near"]:::step
+    Hiraki["開き足 Hiraki-ashi<br>Step to the side"]:::step
+    Fumikomi["踏み込み足 Fumikomi-ashi<br>Stamp with the strike"]:::strike
+    Itsuki["居付き Itsuki<br>Stuck to the floor"]:::fault
 
-    %% 2. LOCOMOTION LEVEL
-    subgraph Locomotion["足さばき - Ashi-sabaki"]
-        direction LR
-        Okuri["送り足<br>Okuri-ashi<br>(Default Sliding)"]
-        Ayumi["歩み足<br>Ayumi-ashi<br>(Cross Walking)"]
-        Hiraki["開き足<br>Hiraki-ashi<br>(Diagonal Evasion)"]
-        Tsugi["継ぎ足<br>Tsugi-ashi<br>(Left Foot Cheat)"]
-    end
-    class Locomotion locomotion;
-
-    %% 3. TERMINATION & EXECUTION LEVEL (Compressed Canvas Fix)
-    subgraph ExecutionBox
-        direction LR
-        Fumikomi["踏み込み足<br>Fumikomi-ashi<br>(Explosive Stamping Step)"]
-        DatotsuLabel["打突<br>Datotsu<br>(Striking Execution)"]
-        
-        %% Forces vertical stacking inside a horizontal layout container
-        Fumikomi ~~~ DatotsuLabel
-    end
-    
-    %% Apply classes & styles safely
-    class Fumikomi execution;
-    style ExecutionBox fill:#424242,stroke:#757575,stroke-width:1px,color:#424242;
-    style DatotsuLabel fill:none,stroke:none,color:#ffffff;
-
-    %% 4. FOOTWORK SICKNESS
-    Itsuku["居付き<br>Itsuki<br>(The Frozen Foot Sickness)"]
-    class Itsuku warning;
-
-    %% Structural Flow Connections
-    Suri --> Locomotion
-    Okuri --> Fumikomi
-    Ayumi --> Fumikomi
-    Suri -.-> Itsuku
-
+    Suri --> Okuri & Ayumi & Tsugi & Hiraki
+    Okuri & Ayumi & Tsugi --> Fumikomi
+    Suri -. "tension lost" .-> Itsuki
 ```
 
 **すり足 (すりあし - Suri-ashi)** is the base of all the footwork: the feet slide near the floor. If a foot is high in the air, you cannot change direction or push off.

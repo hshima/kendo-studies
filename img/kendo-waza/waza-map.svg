@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 650" role="img" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', 'Noto Sans CJK JP', sans-serif">
+<title>Map of kendo techniques, by who starts the attack</title>
+<rect x="0" y="0" width="880" height="650" rx="10" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="440" y="38" font-size="24" font-weight="700" fill="#1f2933" text-anchor="middle">Kendo techniques: who starts the attack?</text>
+<rect x="20" y="60" width="840" height="356" rx="10" fill="#f3f7fd" stroke="#1d5fbf" stroke-width="2"/>
+<text x="40" y="94" font-size="20" font-weight="700" fill="#1d5fbf" text-anchor="start">You start: 仕掛け技 Shikake waza</text>
+<text x="840" y="94" font-size="15" font-weight="400" fill="#52606d" text-anchor="end">Your seme creates the opening.</text>
+<rect x="36" y="110" width="264" height="290" rx="10" fill="#fff" stroke="#b7c9e6" stroke-width="1.5"/>
+<text x="52" y="138" font-size="17" font-weight="700" fill="#1d5fbf" text-anchor="start">Strike directly</text>
+<text x="52" y="168" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">一本打ち Ippon-uchi</text>
+<text x="52" y="189" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">One full strike:</text>
+<text x="52" y="208" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">men, kote, dō or tsuki</text>
+<text x="52" y="244" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">連続 Renzoku</text>
+<text x="52" y="265" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Two or more strikes:</text>
+<text x="52" y="284" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">kote-men, kote-dō</text>
+<rect x="308" y="110" width="264" height="290" rx="10" fill="#fff" stroke="#b7c9e6" stroke-width="1.5"/>
+<text x="324" y="138" font-size="17" font-weight="700" fill="#1d5fbf" text-anchor="start">Move their shinai</text>
+<text x="324" y="168" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">払い Harai</text>
+<text x="324" y="189" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Sweep it</text>
+<text x="324" y="226" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">巻き Maki</text>
+<text x="324" y="247" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Wind around it</text>
+<text x="324" y="284" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">張り Hari</text>
+<text x="324" y="305" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Tap it</text>
+<text x="324" y="342" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">押さえ Osae</text>
+<text x="324" y="363" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Press it</text>
+<rect x="580" y="110" width="264" height="290" rx="10" fill="#fff" stroke="#b7c9e6" stroke-width="1.5"/>
+<text x="596" y="138" font-size="17" font-weight="700" fill="#1d5fbf" text-anchor="start">Use timing or distance</text>
+<text x="596" y="168" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">出ばな Debana</text>
+<text x="596" y="189" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Strike as they start:</text>
+<text x="596" y="208" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">debana-men, debana-gote</text>
+<text x="596" y="244" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">引き Hiki</text>
+<text x="596" y="265" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Strike as you move back:</text>
+<text x="596" y="284" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">hiki-men, hiki-dō</text>
+<text x="596" y="320" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">担ぎ Katsugi</text>
+<text x="596" y="341" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">Shinai to your shoulder first</text>
+<rect x="20" y="436" width="840" height="194" rx="10" fill="#fdf7f2" stroke="#a8480a" stroke-width="2"/>
+<text x="40" y="470" font-size="20" font-weight="700" fill="#a8480a" text-anchor="start">They start: 応じ技 Ōji waza</text>
+<text x="840" y="470" font-size="15" font-weight="400" fill="#52606d" text-anchor="end">Your seme invites the attack.</text>
+<rect x="36" y="486" width="196" height="128" rx="10" fill="#fff" stroke="#e5c6ad" stroke-width="1.5"/>
+<text x="50" y="518" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">抜き Nuki</text>
+<text x="50" y="546" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start">Avoid it</text>
+<text x="50" y="582" font-size="13" font-weight="400" fill="#52606d" text-anchor="start">Example:</text>
+<text x="50" y="601" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">men-nuki-dō</text>
+<rect x="240" y="486" width="196" height="128" rx="10" fill="#fff" stroke="#e5c6ad" stroke-width="1.5"/>
+<text x="254" y="518" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">擦り上げ Suriage</text>
+<text x="254" y="546" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start">Slide it up</text>
+<text x="254" y="582" font-size="13" font-weight="400" fill="#52606d" text-anchor="start">Example:</text>
+<text x="254" y="601" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">men-suriage-men</text>
+<rect x="444" y="486" width="196" height="128" rx="10" fill="#fff" stroke="#e5c6ad" stroke-width="1.5"/>
+<text x="458" y="518" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">返し Kaeshi</text>
+<text x="458" y="546" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start">Receive it, turn over</text>
+<text x="458" y="582" font-size="13" font-weight="400" fill="#52606d" text-anchor="start">Example:</text>
+<text x="458" y="601" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">men-kaeshi-dō</text>
+<rect x="648" y="486" width="196" height="128" rx="10" fill="#fff" stroke="#e5c6ad" stroke-width="1.5"/>
+<text x="662" y="518" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start">打ち落とし Uchiotoshi</text>
+<text x="662" y="546" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start">Knock it down</text>
+<text x="662" y="582" font-size="13" font-weight="400" fill="#52606d" text-anchor="start">Example:</text>
+<text x="662" y="601" font-size="15" font-weight="400" fill="#52606d" text-anchor="start">dō-uchiotoshi-men</text>
+</svg>

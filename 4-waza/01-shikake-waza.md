@@ -10,9 +10,9 @@ In shikake waza you take the initiative: your seme creates the opening, and you 
 
 Shikake waza are proactive techniques. Constant pressure controls the match and makes the opponent react [[hy-kendo-2024]](../sources.md#hy-kendo-2024).
 
-![Map of shikake waza and ōji waza](../img/kendo-waza/shikake-waza_ojiwaza.jpg)
+![Map of kendo techniques. You start: shikake waza. They start: ōji waza.](../img/kendo-waza/waza-map.svg)
 
-*Image: © Felix, HY Kendo [[hy-kendo-2024]](../sources.md#hy-kendo-2024).*
+*Based on the list of techniques in [[hy-kendo-2024]](../sources.md#hy-kendo-2024). The drawing and the groups are new. Diagram made with AI (Claude).*
 
 The techniques that move the opponent's shinai (harai, maki, hari and osae) are also shikake waza. They have [their own chapter](02-breaking-the-center.md).
 

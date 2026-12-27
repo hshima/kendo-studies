@@ -28,9 +28,9 @@ The shinai is round, but you swing it as a sword with an edge. The 弦 (つる -
 
 Hasuji is the path and the angle of that edge. The edge must meet the target straight. If the wrist twists, the side of the shinai hits the target. This is 平打ち (ひらうち - hirauchi), a flat strike, and it is not a valid point. Background: [[rakushinkan-hasuji]](../sources.md#rakushinkan-hasuji).
 
-![Correct cut and flat cut](../img/kendo-waza/hirauchi-vs-correct.png)
+![Correct strike: the edge meets the target. Flat strike: the side meets the target.](../img/kendo-waza/hasuji-edge-vs-flat.svg)
 
-*Image made with AI (Google Nano Banana 2).*
+*The dark shape is the sword that the shinai represents. Diagram made with AI (Claude).*
 
 ### 鎬 (しのぎ - Shinogi): The side of the blade
 
