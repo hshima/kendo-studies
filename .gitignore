@@ -76,3 +76,9 @@ __pycache__/
 *.tmp
 *.log
 .env
+
+# ====================================================================
+# Source Documents (possible copyright: keep local, do not publish)
+# ====================================================================
+# The leading slash matches only the folder at the repository root.
+/sources/
