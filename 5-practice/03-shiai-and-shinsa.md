@@ -1,7 +1,5 @@
-# 試合 (しあい - Shiai) and 審査 (しんさ - Shinsa)
+# [試合 (しあい)](../glossary.md#shiai) and [審査 (しんさ)](../glossary.md#shinsa)
 
-> **Question:** How are matches and grade exams judged?
->
 > **Status:** to write. The list below is an outline only.
 
 ## Topics to develop

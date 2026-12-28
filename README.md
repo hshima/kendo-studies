@@ -1,6 +1,6 @@
 # Kendo studies
 
-Personal study notes about 剣道 (けんどう - Kendō). Each chapter answers one question. Read the chapters in order: each one uses ideas from the chapters before it.
+Personal study notes about 剣道 (けんどう - Kendō). This is an evolving document: chapters are added, corrected and changed over time.
 
 ## About these notes
 
@@ -10,28 +10,38 @@ I write these notes with the help of AI tools. My aim is to improve my own knowl
 
 ## Chapters
 
-| Chapter | Question | Status |
+| Chapter | Topics | Status |
 |---|---|---|
 | **1. Foundations** | | |
-| [What is kendo](1-foundations/01-what-is-kendo.md) | Why do we practice? | To write |
-| [History](1-foundations/02-history.md) | Where does kendo come from? | To write |
-| [Reihō](1-foundations/03-reiho.md) | How do I show respect? | To write |
+| [What is kendo](1-foundations/01-what-is-kendo.md) | Concept, purpose and ethics | To write |
+| [History](1-foundations/02-history.md) | Origins and modern kendo | To write |
+| [Reihō](1-foundations/03-reiho.md) | Etiquette and ritual | To write |
 | **2. Basics** | | |
-| [Equipment](2-basics/01-equipment.md) | What do I use, and how do I care for it? | To write |
-| [Kamae and grip](2-basics/02-kamae-and-grip.md) | How do I stand and hold the shinai? | Draft |
-| [Footwork and body](2-basics/03-footwork-and-body.md) | How do I move? | Draft |
-| [Valid strike](2-basics/04-valid-strike.md) | What makes a point? | Draft |
+| [Equipment](2-basics/01-equipment.md) | Shinai, bōgu and clothing | To write |
+| [Kamae and grip](2-basics/02-kamae-and-grip.md) | Kamae, tenouchi, hasuji, shinogi, omote and ura | Draft |
+| [Footwork and body](2-basics/03-footwork-and-body.md) | Ashi-sabaki, fumikomi, itsuki, tai-sabaki | Draft |
+| [Valid strike](2-basics/04-valid-strike.md) | Ippon, ki-ken-tai-icchi, zanshin | Draft |
 | **3. Strategy** | | |
-| [Ma and maai](3-strategy/01-ma-and-maai.md) | Where and when am I in range? | In discussion |
-| [Seme and sen](3-strategy/02-seme-and-sen.md) | How do I create the chance to strike? | Draft |
+| [Ma and maai](3-strategy/01-ma-and-maai.md) | Distance and interval | In discussion |
+| [Seme and sen](3-strategy/02-seme-and-sen.md) | Pressure, sansappō, shikai, initiative | Draft |
 | **4. Waza** | | |
-| [Shikake waza](4-waza/01-shikake-waza.md) | How do I attack first? | Draft |
-| [Breaking the center](4-waza/02-breaking-the-center.md) | How do I move their shinai? | Draft |
-| [Ōji waza](4-waza/03-oji-waza.md) | How do I answer an attack? | Started |
+| [Shikake waza](4-waza/01-shikake-waza.md) | Single strikes, combinations, debana | Draft |
+| [Breaking the center](4-waza/02-breaking-the-center.md) | Harai, maki, hari, osae | Draft |
+| [Ōji waza](4-waza/03-oji-waza.md) | Nuki, suriage, kaeshi, uchiotoshi | Started |
 | **5. Practice** | | |
-| [Keiko](5-practice/01-keiko.md) | How do I train? | To write |
-| [Kata](5-practice/02-kata.md) | What do the forms teach? | To write |
-| [Shiai and shinsa](5-practice/03-shiai-and-shinsa.md) | How are matches and grade exams judged? | To write |
+| [Keiko](5-practice/01-keiko.md) | Types of training | To write |
+| [Kata](5-practice/02-kata.md) | Nihon Kendō Kata | To write |
+| [Shiai and shinsa](5-practice/03-shiai-and-shinsa.md) | Matches and grade exams | To write |
+
+## Language and glossary
+
+Kendo terms are in Japanese. The first mention in each section gives the reading in brackets, and most of these link to the [glossary](glossary.md). Later mentions in the same section show only the Japanese.
+
+The glossary gives the reading, the romaji (the official Japanese standard of 2025, based on Hepburn), and one agreed translation in English and Portuguese. This page and the diagrams also use romaji, so that all readers can find their way.
+
+To write a term in a chapter: `[間合い (まあい)](../glossary.md#maai)`.
+
+These notes are made to be read on a screen, with links.
 
 ## How sources work
 

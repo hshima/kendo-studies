@@ -1,83 +1,81 @@
 # Breaking the center
 
-> **Question:** How do I move their shinai?
-
 ## In one sentence
 
-When pressure alone does not open the center, move the opponent's shinai and strike in the same motion.
+When pressure alone does not open the center, move the opponent's [竹刀 (しない)](../glossary.md#shinai) and strike in the same motion.
 
 ## The idea
 
-These techniques are part of [shikake waza](01-shikake-waza.md). They have their own chapter because they all act on the opponent's shinai.
+These techniques are part of [仕掛け技 (しかけわざ)](01-shikake-waza.md). They have their own chapter because they all act on the opponent's [竹刀 (しない)](../glossary.md#shinai).
 
 ### The two directions
 
-This is the view from your side. See [omote and ura](../2-basics/02-kamae-and-grip.md).
+This is the view from your side. See [表 (おもて) and 裏 (うら)](../2-basics/02-kamae-and-grip.md).
 
-| Side | You sweep | Their shinai goes to | What opens |
+| Side | You sweep | Their [竹刀 (しない)](../glossary.md#shinai) goes to | What opens |
 |---|---|---|---|
-| 表 (おもて - Omote) | From your right to your left | Your left (their right) | Men |
-| 裏 (うら - Ura) | From your left to your right | Your right (their left) | Kote and men |
+| [表](../glossary.md#omote) | From your right to your left | Your left (their right) | [面 (めん)](../glossary.md#men) |
+| [裏](../glossary.md#ura) | From your left to your right | Your right (their left) | [小手 (こて)](../glossary.md#kote) and 面 |
 
 ![Seen from above: an omote sweep sends their shinai to your left, an ura sweep sends it to your right.](../img/kendo-waza/omote-ura-sweep.svg)
 
-*The dashed line shows their shinai before the sweep. Diagram made with AI (Claude).*
+*The dashed line shows their 竹刀 before the sweep. Diagram made with AI (Claude).*
 
 ### Choose by the opponent
 
-Imazato divides opponents by grip and by the height of the kensen [[imazato-2024, p. 3]](../sources.md#imazato-2024):
+Imazato divides opponents by grip and by the height of the [剣先 (けんせん)](../glossary.md#kensen) [[imazato-2024, p. 3]](../sources.md#imazato-2024):
 
-| Grip | Kensen | What to do |
+| Grip | 剣先 | What to do |
 |---|---|---|
-| Soft | Low | Press or hit the kensen from above. Strike men or tsuki before it returns. |
-| Soft | High | Harai from ura, then kote or men. Maki waza can also work. |
-| Tight | Low | Take ura, then tsuki or men. Or take omote, and strike from ura when the shinai comes back. |
-| Tight | High | Press a little from omote and show men. When they push back, strike kote, or men or tsuki from ura. |
+| Soft | Low | Press or hit the 剣先 from above. Strike [面 (めん)](../glossary.md#men) or [突き (つき)](../glossary.md#tsuki) before it returns. |
+| Soft | High | [払い (はらい)](../glossary.md#harai-waza) from [裏 (うら)](../glossary.md#ura), then [小手 (こて)](../glossary.md#kote) or 面. [巻き技 (まきわざ)](../glossary.md#maki-waza) can also work. |
+| Tight | Low | Take 裏, then 突き or 面. Or take [表 (おもて)](../glossary.md#omote), and strike from 裏 when the [竹刀 (しない)](../glossary.md#shinai) comes back. |
+| Tight | High | Press a little from 表 and show 面. When they push back, strike 小手, or 面 or 突き from 裏. |
 
-**Check this point:** The first notes said that harai is for a rigid kamae. Imazato says that a tight grip rebounds, and that you must use the rebound. `[unverified]`
+**Check this point:** The first notes said that 払い is for a rigid [構え (かまえ)](../glossary.md#kamae). Imazato says that a tight grip rebounds, and that you must use the rebound. `[unverified]`
 
-### 払い技 (はらいわざ - Harai waza): Sweep
+### [払い技 (はらいわざ)](../glossary.md#harai-waza): Sweep
 
-A short, sharp sweep moves their shinai off the center. The sweep and the strike are one movement.
+A short, sharp sweep moves their [竹刀 (しない)](../glossary.md#shinai) off the center. The sweep and the strike are one movement.
 
-**払い面 (はらいめん - Harai-men)**
+**[払い面 (はらいめん)](../glossary.md#harai-men)**
 
-- **Omote:** Sweep their shinai to your left, then cut men straight.
-- **Ura:** Sweep their shinai to your right, then cut men straight.
+- **[表 (おもて)](../glossary.md#omote):** Sweep their 竹刀 to your left, then cut [面 (めん)](../glossary.md#men) straight.
+- **[裏 (うら)](../glossary.md#ura):** Sweep their 竹刀 to your right, then cut 面 straight.
 
 Sources: [[omote-ura-video]](../sources.md#omote-ura-video), [[imazato-2024]](../sources.md#imazato-2024)
 
-**払い小手 (はらいごて - Harai-gote)**
+**[払い小手 (はらいごて)](../glossary.md#harai-gote)**
 
-- **Ura (usual):** Their kote is on your left. Sweep their shinai to your right, away from the kote. Then strike with a small movement.
-- **Omote (less common):** The sweep moves their shinai to your left, over the kote side. It can work as a threat to men: the hands rise and the kote opens. `[unverified]`
+- **裏 (usual):** Their [小手 (こて)](../glossary.md#kote) is on your left. Sweep their 竹刀 to your right, away from the 小手. Then strike with a small movement.
+- **表 (less common):** The sweep moves their 竹刀 to your left, over the 小手 side. It can work as a threat to 面: the hands rise and the 小手 opens. `[unverified]`
 
 Sources: [[haraigote-video]](../sources.md#haraigote-video), [[komeda-2024]](../sources.md#komeda-2024)
 
-**払い胴 (はらいどう - Harai-dō)**
+**[払い胴 (はらいどう)](../glossary.md#harai-do)**
 
-- Use it when the opponent often raises the hands to protect men.
-- Sweep upward (払い上げ, はらいあげ - harai-age). When the hands rise, cut the right dō.
-- An omote sweep can also open the left side, for 逆胴 (ぎゃくどう - gyaku-dō). `[unverified]`
+- Use it when the opponent often raises the hands to protect 面.
+- Sweep upward ([払い上げ (はらいあげ)](../glossary.md#harai-age)). When the hands rise, cut the right [胴 (どう)](../glossary.md#do).
+- An 表 sweep can also open the left side, for [逆胴 (ぎゃくどう)](../glossary.md#gyaku-do). `[unverified]`
 
-### 巻き技 (まきわざ - Maki waza): Spiral
+### [巻き技 (まきわざ)](../glossary.md#maki-waza): Spiral
 
-To write. Imazato mentions it against a high kensen [[imazato-2024, p. 3]](../sources.md#imazato-2024).
+To write. Imazato mentions it against a high [剣先 (けんせん)](../glossary.md#kensen) [[imazato-2024, p. 3]](../sources.md#imazato-2024).
 
-### 張り技 (はりわざ - Hari waza): Tap
+### [張り技 (はりわざ)](../glossary.md#hari-waza): Tap
 
 To write.
 
-### 押さえ技 (おさえわざ - Osae waza): Press
+### [押さえ技 (おさえわざ)](../glossary.md#osae-waza): Press
 
 To write.
 
 ## In practice
 
-Harai, step by step:
+[払い (はらい)](../glossary.md#harai-waza), step by step:
 
-1. Enter issoku ittō no maai.
-2. Contact the upper third of their shinai, below the kensen. Use the shinogi.
+1. Enter [一足一刀の間合い (いっそくいっとうのまあい)](../glossary.md#issoku-itto-no-maai).
+2. Contact the upper third of their [竹刀 (しない)](../glossary.md#shinai), below the [剣先 (けんせん)](../glossary.md#kensen). Use the [鎬 (しのぎ)](../glossary.md#shinogi).
 3. Move the wrists, not the arms.
 4. Continue directly into the strike. Do not stop or pull back.
 5. Strike as the right foot stamps.
@@ -85,7 +83,7 @@ Harai, step by step:
 ## Common mistakes
 
 - You sweep, stop, and then strike.
-- You hit too near the tsuba, so their shinai does not move.
+- You hit too near the [鍔 (つば)](../glossary.md#tsuba), so their [竹刀 (しない)](../glossary.md#shinai) does not move.
 - You sweep too wide and lose your own center.
 
 ## My notes

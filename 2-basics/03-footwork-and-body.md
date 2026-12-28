@@ -1,14 +1,12 @@
 # Footwork and body
 
-> **Question:** How do I move?
-
 ## In one sentence
 
 The power of a strike starts at the left foot, so the feet must always be ready to move.
 
 ## The idea
 
-### 足さばき (あしさばき - Ashi-sabaki): Footwork
+### [足さばき (あしさばき)](../glossary.md#ashi-sabaki): Footwork
 
 Your feet control the distance, start the strike and keep your balance after it.
 
@@ -32,44 +30,44 @@ graph TD
     Suri -. "tension lost" .-> Itsuki
 ```
 
-**すり足 (すりあし - Suri-ashi)** is the base of all the footwork: the feet slide near the floor. If a foot is high in the air, you cannot change direction or push off.
+**[すり足 (すりあし)](../glossary.md#suri-ashi)** is the base of all the footwork: the feet slide near the floor. If a foot is high in the air, you cannot change direction or push off.
 
 | Footwork | Movement | Use |
 |---|---|---|
-| 送り足 (おくりあし - Okuri-ashi) | The right foot leads, the left foot follows at once. The feet do not cross. | The normal step |
-| 歩み足 (あゆみあし - Ayumi-ashi) | The feet pass each other, as in normal walking. | A large distance |
-| 開き足 (ひらきあし - Hiraki-ashi) | You step to the side and turn to face the opponent. | Evasion and [ōji waza](../4-waza/03-oji-waza.md) |
-| 継ぎ足 (つぎあし - Tsugi-ashi) | The left foot comes near the right foot before the attack. | More reach, but you are open during the step |
+| [送り足 (おくりあし)](../glossary.md#okuri-ashi) | The right foot leads, the left foot follows at once. The feet do not cross. | The normal step |
+| [歩み足 (あゆみあし)](../glossary.md#ayumi-ashi) | The feet pass each other, as in normal walking. | A large distance |
+| [開き足 (ひらきあし)](../glossary.md#hiraki-ashi) | You step to the side and turn to face the opponent. | Evasion and [応じ技 (おうじわざ)](../4-waza/03-oji-waza.md) |
+| [継ぎ足 (つぎあし)](../glossary.md#tsugi-ashi) | The left foot comes near the right foot before the attack. | More reach, but you are open during the step |
 
-### 踏み込み足 (ふみこみあし - Fumikomi-ashi): The stamping step
+### [踏み込み足 (ふみこみあし)](../glossary.md#fumikomi-ashi): The stamping step
 
-Fumikomi-ashi is part of the strike, not a way to travel. The right foot moves forward near the floor, then stamps at the moment of the strike. It gives the "body" part of [ki-ken-tai-ichi](04-valid-strike.md).
+踏み込み足 is part of the strike, not a way to travel. The right foot moves forward near the floor, then stamps at the moment of the strike. It gives the "body" part of [気剣体一致 (きけんたいいっち)](04-valid-strike.md).
 
 ### The left leg
 
 The left leg is the engine. Keep it ready, like a spring.
 
-- **Knee:** Keep the ひかがみ (hikagami), the back of the left knee, extended but not stiff. Do not let it bend and go soft.
+- **Knee:** Keep the [ひかがみ](../glossary.md#hikagami), the back of the left knee, extended but not stiff. Do not let it bend and go soft.
 - **Heel:** Keep the left heel slightly off the floor.
 - **Start:** Push down and back into the floor with the left foot. The hips then move forward.
 - **Recovery:** When the right foot lands, bring the left foot forward at once.
 
-### 居付き (いつき - Itsuki): Stuck to the floor
+### [居付き (いつき)](../glossary.md#itsuki): Stuck to the floor
 
-Itsuki is the state where your feet feel "glued" to the floor. The verb is 居付く (いつく - itsuku). It occurs when the weight goes to the heels or the left knee loses its tension. You cannot react, so you are an easy target.
+居付き is the state where your feet feel "glued" to the floor. The verb is [居付く (いつく)](../glossary.md#itsuku). It occurs when the weight goes to the heels or the left knee loses its tension. You cannot react, so you are an easy target.
 
-### 体さばき (たいさばき - Tai-sabaki): Body movement
+### [体さばき (たいさばき)](../glossary.md#tai-sabaki): Body movement
 
-Ashi-sabaki moves the feet. Tai-sabaki moves and turns the whole body.
+[足さばき (あしさばき)](../glossary.md#ashi-sabaki) moves the feet. 体さばき moves and turns the whole body.
 
-- **転換 (てんかん - Tenkan), pivot:** Turn the hips and the torso away from the line of attack. Keep the kensen toward the opponent.
+- **[転換 (てんかん)](../glossary.md#tenkan), pivot:** Turn the hips and the torso away from the line of attack. Keep the [剣先 (けんせん)](../glossary.md#kensen) toward the opponent.
 - **Turn to face the opponent:** When the opponent passes you, turn at once and face them.
-- **体当たり (たいあたり - Tai-atari), body contact:** At close distance, keep the back straight and the hips stable. Then you keep your balance and can continue the attack.
+- **[体当たり (たいあたり)](../glossary.md#tai-atari), body contact:** At close distance, keep the back straight and the hips stable. Then you keep your balance and can continue the attack.
 
 ## In practice
 
-- Move the kensen, the feet and the body together when you apply pressure [[imazato-2024, p. 6]](../sources.md#imazato-2024).
-- Give regular practice time to suri-ashi. It is far from our daily movements, so it does not come naturally [[imazato-2024, p. 7]](../sources.md#imazato-2024).
+- Move the [剣先 (けんせん)](../glossary.md#kensen), the feet and the body together when you apply pressure [[imazato-2024, p. 6]](../sources.md#imazato-2024).
+- Give regular practice time to [すり足 (すりあし)](../glossary.md#suri-ashi). It is far from our daily movements, so it does not come naturally [[imazato-2024, p. 7]](../sources.md#imazato-2024).
 
 ## Common mistakes
 

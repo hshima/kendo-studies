@@ -1,15 +1,13 @@
-# 稽古 (けいこ - Keiko): Training
+# [稽古 (けいこ)](../glossary.md#keiko): Training
 
-> **Question:** How do I train?
->
 > **Status:** to write. The list below is an outline only.
 
 ## Topics to develop
 
-- Suburi
-- Kirikaeshi
-- Uchikomi and kakari-geiko
-- Ji-geiko
+- [素振り (すぶり)](../glossary.md#suburi)
+- [切り返し (きりかえし)](../glossary.md#kirikaeshi)
+- [打ち込み (うちこみ)](../glossary.md#uchikomi) and [掛かり稽古 (かかりげいこ)](../glossary.md#kakari-geiko)
+- [地稽古 (じげいこ)](../glossary.md#ji-geiko)
 
 ## My notes
 
