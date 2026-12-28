@@ -28,7 +28,7 @@ The [index](index.md) also lists the sections of each chapter.
 | [Suburi](3-basic-training/01-suburi.md) | Purpose, types and routine | To write |
 | [Basic drills](3-basic-training/02-basic-drills.md) | Kirikaeshi, uchikomi, kakari-geiko | To write |
 | **4. Strategy** | | |
-| [Ma and maai](4-strategy/01-ma-and-maai.md) | Distance and interval | In discussion |
+| [Ma and maai](4-strategy/01-ma-and-maai.md) | Distance and interval | Draft |
 | [Seme and the center](4-strategy/02-seme-and-center.md) | Pressure, sansappō | Draft |
 | [Tame](4-strategy/03-tame.md) | Readiness under pressure | To write |
 | [Sen and opportunities](4-strategy/04-sen-and-opportunities.md) | Initiative, shikai, reading the opponent | Started |

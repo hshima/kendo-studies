@@ -91,6 +91,7 @@ One agreed translation for each term. If a translation changes, change it here f
 | <a id="issoku-itto-no-maai"></a>一足一刀の間合い | いっそくいっとうのまあい | issoku ittō no maai | one-step, one-sword distance | distância de um passo e um golpe | [4.1](4-strategy/01-ma-and-maai.md) |
 | <a id="ken-o-korosu"></a>剣を殺す | けんをころす | ken o korosu | to kill the sword | matar a espada | [4.2](4-strategy/02-seme-and-center.md) |
 | <a id="ki-o-korosu"></a>気を殺す | きをころす | ki o korosu | to kill the spirit | matar o espírito | [4.2](4-strategy/02-seme-and-center.md) |
+| <a id="kojin-no-maai"></a>交刃の間合い | こうじんのまあい | kōjin no maai | distance where the swords cross | distância em que as espadas se cruzam | [4.1](4-strategy/01-ma-and-maai.md) |
 | <a id="ku"></a>懼 | く | ku | fear | medo | [4.4](4-strategy/04-sen-and-opportunities.md) |
 | <a id="kyo"></a>驚 | きょう | kyō | surprise | surpresa | [4.4](4-strategy/04-sen-and-opportunities.md) |
 | <a id="ma"></a>間 | ま | ma | interval in space and time | intervalo no espaço e no tempo | [4.1](4-strategy/01-ma-and-maai.md) |
@@ -100,6 +101,7 @@ One agreed translation for each term. If a translation changes, change it here f
 | <a id="sen"></a>先 | せん | sen | initiative | iniciativa | [4.4](4-strategy/04-sen-and-opportunities.md) |
 | <a id="sensen-no-sen"></a>先々の先 | せんせんのせん | sensen no sen | initiative before the opponent moves | iniciativa antes de o oponente se mover | [4.4](4-strategy/04-sen-and-opportunities.md) |
 | <a id="shikai"></a>四戒 | しかい | shikai | four sicknesses of the mind | quatro males da mente | [4.4](4-strategy/04-sen-and-opportunities.md) |
+| <a id="shokujin-no-maai"></a>触刃の間合い | しょくじんのまあい | shokujin no maai | distance where the sword tips touch | distância em que as pontas das espadas se tocam | [4.1](4-strategy/01-ma-and-maai.md) |
 | <a id="sutemi"></a>捨て身 | すてみ | sutemi | full commitment | entrega total | [5.1](5-waza/01-shikake-waza.md) |
 | <a id="tai-no-sen"></a>対の先 | たいのせん | tai no sen | initiative at the same moment | iniciativa simultânea | [4.4](4-strategy/04-sen-and-opportunities.md) |
 | <a id="tame"></a>溜め | ため | tame | readiness held under pressure | prontidão mantida sob pressão | [4.3](4-strategy/03-tame.md) |
@@ -136,6 +138,7 @@ One agreed translation for each term. If a translation changes, change it here f
 | <a id="renzoku-waza"></a>連続技 | れんぞくわざ | renzoku waza | combination techniques | técnicas em sequência | [5.1](5-waza/01-shikake-waza.md) |
 | <a id="sandan-waza"></a>三段技 | さんだんわざ | sandan waza | three-strike combination | combinação de três golpes | [5.1](5-waza/01-shikake-waza.md) |
 | <a id="shikake-waza"></a>仕掛け技 | しかけわざ | shikake waza | techniques where you attack first | técnicas em que você ataca primeiro | [5.1](5-waza/01-shikake-waza.md) |
+| <a id="tobikomi-men"></a>飛び込み面 | とびこみめん | tobikomi-men | men strike with a leap forward | golpe de men com salto à frente | [4.1](4-strategy/01-ma-and-maai.md) |
 | <a id="tsuki"></a>突き | つき | tsuki | thrust to the throat | estocada na garganta | [5.1](5-waza/01-shikake-waza.md) |
 | <a id="waza"></a>技 | わざ | waza | technique | técnica | [5.1](5-waza/01-shikake-waza.md) |
 

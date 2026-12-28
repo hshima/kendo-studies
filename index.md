@@ -38,10 +38,14 @@ All the chapters and their sections. Read them in any order.
 
 ## 4. Strategy
 
-- **[4.1 Ma and maai](4-strategy/01-ma-and-maai.md)**: Distance and interval (in discussion)
-  - [間合い (まあい): Distance / spacing](4-strategy/01-ma-and-maai.md#間合い-まあい-distance--spacing)
-  - [Combining 間合い (まあい) with 先々の先 (せんせんのせん)](4-strategy/01-ma-and-maai.md#combining-間合い-まあい-with-先々の先-せんせんのせん)
-  - [Ideas to discuss](4-strategy/01-ma-and-maai.md#ideas-to-discuss)
+- **[4.1 Ma and maai](4-strategy/01-ma-and-maai.md)**: Distance and interval (draft)
+  - [間 (ま): The space between](4-strategy/01-ma-and-maai.md#間-ま-the-space-between)
+  - [The distances](4-strategy/01-ma-and-maai.md#the-distances)
+  - [Your distance and their distance](4-strategy/01-ma-and-maai.md#your-distance-and-their-distance)
+  - [Entering](4-strategy/01-ma-and-maai.md#entering)
+  - [What the opponent does](4-strategy/01-ma-and-maai.md#what-the-opponent-does)
+  - [飛び込み面 (とびこみめん)](4-strategy/01-ma-and-maai.md#飛び込み面-とびこみめん)
+  - [小手 (こて) from 触刃の間合い (しょくじんのまあい)](4-strategy/01-ma-and-maai.md#小手-こて-from-触刃の間合い-しょくじんのまあい)
 - **[4.2 Seme and the center](4-strategy/02-seme-and-center.md)**: Pressure, sansappō (draft)
   - [攻め (せめ): Pressure](4-strategy/02-seme-and-center.md#攻め-せめ-pressure)
   - [三殺法 (さんさっぽう): The three ways to neutralize](4-strategy/02-seme-and-center.md#三殺法-さんさっぽう-the-three-ways-to-neutralize)
@@ -49,6 +53,7 @@ All the chapters and their sections. Read them in any order.
 - **[4.4 Sen and opportunities](4-strategy/04-sen-and-opportunities.md)**: Initiative, shikai, reading the opponent (started)
   - [四戒 (しかい): The four sicknesses](4-strategy/04-sen-and-opportunities.md#四戒-しかい-the-four-sicknesses)
   - [先 (せん): Initiative](4-strategy/04-sen-and-opportunities.md#先-せん-initiative)
+  - [Combining 間合い (まあい) with 先々の先 (せんせんのせん)](4-strategy/04-sen-and-opportunities.md#combining-間合い-まあい-with-先々の先-せんせんのせん)
 
 ## 5. Waza
 
