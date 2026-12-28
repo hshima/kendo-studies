@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [1. Foundations](../index.md#1-foundations) › 1.3 Reihō
+
 # [礼法 (れいほう)](../glossary.md#reiho): Etiquette and ritual
 
 > **Status:** to write. The list below is an outline only.
@@ -15,3 +17,7 @@
 ## Sources
 
 None yet. See [sources.md](../sources.md).
+
+---
+
+← [1.2 History](../1-foundations/02-history.md) | [Index](../index.md) | [2.1 Equipment](../2-basics/01-equipment.md) →

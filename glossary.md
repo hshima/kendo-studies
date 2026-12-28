@@ -1,3 +1,5 @@
+[Kendo studies](README.md) › [Index](index.md) › Glossary
+
 # Glossary
 
 One agreed translation for each term. If a translation changes, change it here first.
@@ -156,6 +158,7 @@ One agreed translation for each term. If a translation changes, change it here f
 
 | Term | Reading | Romaji | English | Português | Chapter |
 |---|---|---|---|---|---|
+| <a id="bokuto-kihon"></a>木刀による剣道基本技稽古法 | ぼくとうによるけんどうきほんわざけいこほう | bokutō ni yoru kendō kihon waza keiko-hō | training method for basic kendo techniques with a wooden sword | método de treino das técnicas básicas de kendo com espada de madeira | [5.2](5-practice/02-kata.md) |
 | <a id="do-way"></a>道 | どう | dō | way, path | caminho | [1.1](1-foundations/01-what-is-kendo.md) |
 | <a id="dojo"></a>道場 | どうじょう | dōjō | training hall | local de treino | [1.3](1-foundations/03-reiho.md) |
 | <a id="ji-geiko"></a>地稽古 | じげいこ | ji-geiko | free practice | treino livre | [5.1](5-practice/01-keiko.md) |

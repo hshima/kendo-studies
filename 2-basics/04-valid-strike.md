@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.4 Valid strike
+
 # Valid strike
 
 ## In one sentence
@@ -40,3 +42,7 @@ After the strike, you must also show [残心 (ざんしん)](../glossary.md#zans
 ## Sources
 
 None yet. A good first source is the official match rules.
+
+---
+
+← [2.3 Footwork and body](../2-basics/03-footwork-and-body.md) | [Index](../index.md) | [3.1 Ma and maai](../3-strategy/01-ma-and-maai.md) →

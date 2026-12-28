@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.3 Ōji waza
+
 # [応じ技 (おうじわざ)](../glossary.md#oji-waza): Answering an attack
 
 ## In one sentence
@@ -43,3 +45,7 @@ To write.
 
 - [imazato-2024](../sources.md#imazato-2024)
 - [hy-kendo-2024](../sources.md#hy-kendo-2024)
+
+---
+
+← [4.2 Breaking the center](../4-waza/02-breaking-the-center.md) | [Index](../index.md) | [5.1 Keiko](../5-practice/01-keiko.md) →

@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [1. Foundations](../index.md#1-foundations) › 1.1 What is kendo
+
 # What is kendo
 
 > **Status:** to write. The list below is an outline only.
@@ -13,3 +15,7 @@
 ## Sources
 
 None yet. See [sources.md](../sources.md).
+
+---
+
+[Index](../index.md) | [1.2 History](../1-foundations/02-history.md) →

@@ -1,3 +1,5 @@
+[Kendo studies](README.md) › [Index](index.md) › Sources
+
 # Sources
 
 The "Local" links open only on my computer. Git does not publish the `sources/` folder, because some documents have copyright. Use the "Online" link instead.
@@ -12,6 +14,9 @@ The "Local" links open only on my computer. Git does not publish the `sources/` 
 | <a id="haraigote-video"></a>`haraigote-video` | "Tip of the week: haraigote" | Video | [Open](https://www.youtube.com/shorts/ukQT4m2d4HQ) | None | None | 4.2 |
 | <a id="men-video"></a>`men-video` | "[WAZA STUDY] - 8 Ways to Make a Successful MEN Strike!" | Video | [Open](https://youtu.be/YsAV3rx_UEE) | None | None | Not used yet |
 | <a id="kendo-guide"></a>`kendo-guide` | "Kendo Techniques Guide", kendo-guide.com | Article | [Open](https://www.kendo-guide.com/kendo_techniques.html) | To add | To add | Not used yet |
+| <a id="ajkf-kata-ja-video"></a>`ajkf-kata-ja-video` | AJKF (All Japan Kendo Federation), "Nippon Kendo Kata (Japanese)", 2022-03 | Video | [Open](https://www.youtube.com/watch?v=YkPkC_qcZF4&t=41s) | None | None | 5.2 |
+| <a id="ajkf-kata-en-video"></a>`ajkf-kata-en-video` | AJKF, "Nippon Kendo Kata (English)", 2022-03 | Video | [Open](https://www.youtube.com/watch?v=QIpPUdTCv-Y&t=656s) | None | None | 5.2 |
+| <a id="ajkf-bokuto-kihon-video"></a>`ajkf-bokuto-kihon-video` | AJKF, "Training Method for Fundamental Kendo Techniques with a Bokuto (Japanese)", 2020-12 | Video | [Open](https://www.youtube.com/watch?v=WeS8rmOTBIM&t=48s) | None | None | 5.2 |
 
 ## Sources to find
 

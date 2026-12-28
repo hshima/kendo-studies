@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.2 Breaking the center
+
 # Breaking the center
 
 ## In one sentence
@@ -95,3 +97,7 @@ To write.
 - [omote-ura-video](../sources.md#omote-ura-video)
 - [haraigote-video](../sources.md#haraigote-video)
 - To find: the AJKF document from the first notes. See [sources.md](../sources.md).
+
+---
+
+← [4.1 Shikake waza](../4-waza/01-shikake-waza.md) | [Index](../index.md) | [4.3 Ōji waza](../4-waza/03-oji-waza.md) →

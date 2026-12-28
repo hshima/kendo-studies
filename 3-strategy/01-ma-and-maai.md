@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [3. Strategy](../index.md#3-strategy) › 3.1 Ma and maai
+
 # [間 (ま)](../glossary.md#ma) and [間合い (まあい)](../glossary.md#maai)
 
 > **Status:** in discussion. The text below is the original text. We will develop it together.
@@ -43,3 +45,7 @@ To execute 先々の先, you cannot wait in a passive distance. You must use 間
 ## Sources
 
 - [imazato-2024](../sources.md#imazato-2024)
+
+---
+
+← [2.4 Valid strike](../2-basics/04-valid-strike.md) | [Index](../index.md) | [3.2 Seme and sen](../3-strategy/02-seme-and-sen.md) →

@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [3. Strategy](../index.md#3-strategy) › 3.2 Seme and sen
+
 # [攻め (せめ)](../glossary.md#seme) and [先 (せん)](../glossary.md#sen)
 
 ## In one sentence
@@ -65,3 +67,7 @@ The four ideas make one sequence:
 ## Sources
 
 - [imazato-2024](../sources.md#imazato-2024)
+
+---
+
+← [3.1 Ma and maai](../3-strategy/01-ma-and-maai.md) | [Index](../index.md) | [4.1 Shikake waza](../4-waza/01-shikake-waza.md) →

@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.1 Shikake waza
+
 # [仕掛け技 (しかけわざ)](../glossary.md#shikake-waza): Attacking first
 
 ## In one sentence
@@ -75,3 +77,7 @@ To write.
 - [hy-kendo-2024](../sources.md#hy-kendo-2024)
 - [imazato-2024](../sources.md#imazato-2024)
 - To find: the AJKF document from the first notes. See [sources.md](../sources.md).
+
+---
+
+← [3.2 Seme and sen](../3-strategy/02-seme-and-sen.md) | [Index](../index.md) | [4.2 Breaking the center](../4-waza/02-breaking-the-center.md) →

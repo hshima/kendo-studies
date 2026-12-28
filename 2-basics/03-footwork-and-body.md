@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.3 Footwork and body
+
 # Footwork and body
 
 ## In one sentence
@@ -80,3 +82,7 @@ The left leg is the engine. Keep it ready, like a spring.
 ## Sources
 
 - [imazato-2024](../sources.md#imazato-2024)
+
+---
+
+← [2.2 Kamae and grip](../2-basics/02-kamae-and-grip.md) | [Index](../index.md) | [2.4 Valid strike](../2-basics/04-valid-strike.md) →

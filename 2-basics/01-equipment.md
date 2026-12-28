@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.1 Equipment
+
 # Equipment
 
 > **Status:** to write. The list below is an outline only.
@@ -14,3 +16,7 @@
 ## Sources
 
 None yet. See [sources.md](../sources.md).
+
+---
+
+← [1.3 Reihō](../1-foundations/03-reiho.md) | [Index](../index.md) | [2.2 Kamae and grip](../2-basics/02-kamae-and-grip.md) →

@@ -1,3 +1,5 @@
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.2 Kamae and grip
+
 # [構え (かまえ)](../glossary.md#kamae) and grip
 
 ## In one sentence
@@ -65,3 +67,7 @@ The opponent's right [小手 (こて)](../glossary.md#kote) is on **your left**.
 
 - [imazato-2024](../sources.md#imazato-2024)
 - [rakushinkan-hasuji](../sources.md#rakushinkan-hasuji)
+
+---
+
+← [2.1 Equipment](../2-basics/01-equipment.md) | [Index](../index.md) | [2.3 Footwork and body](../2-basics/03-footwork-and-body.md) →

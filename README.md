@@ -10,6 +10,8 @@ I write these notes with the help of AI tools. My aim is to improve my own knowl
 
 ## Chapters
 
+The [index](index.md) also lists the sections of each chapter.
+
 | Chapter | Topics | Status |
 |---|---|---|
 | **1. Foundations** | | |
@@ -54,6 +56,8 @@ All the sources are in [sources.md](sources.md). Each source has a short ID.
 **Text without a mark has no confirmed source yet.** Most of the drafts are in this condition.
 
 ## Shape of a chapter
+
+The first line shows where the chapter is. The last line links to the previous chapter, the [index](index.md) and the next chapter. If you add, move or rename a chapter or a section, update these links and the index.
 
 1. In one sentence
 2. The idea
