@@ -1,4 +1,4 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.1 Shikake waza
+[Kendo studies](../README.md) › [Index](../index.md) › [5. Waza](../index.md#5-waza) › 5.1 Shikake waza
 
 # [仕掛け技 (しかけわざ)](../glossary.md#shikake-waza): Attacking first
 
@@ -77,7 +77,9 @@ To write.
 - [hy-kendo-2024](../sources.md#hy-kendo-2024)
 - [imazato-2024](../sources.md#imazato-2024)
 - To find: the AJKF document from the first notes. See [sources.md](../sources.md).
+- To read: Koda Kunihide, "Kendo instructions", parts 2 and 3
+- To read: Teramoto Shoji, "How do elite swordsmen hit men?"
 
 ---
 
-← [3.2 Seme and sen](../3-strategy/02-seme-and-sen.md) | [Index](../index.md) | [4.2 Breaking the center](../4-waza/02-breaking-the-center.md) →
+← [4.4 Sen and opportunities](../4-strategy/04-sen-and-opportunities.md) | [Index](../index.md) | [5.2 Breaking the center](../5-waza/02-breaking-the-center.md) →

@@ -1,18 +1,12 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.2 Kamae and grip
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Body and sword](../index.md#2-body-and-sword) › 2.3 Grip and blade
 
-# [構え (かまえ)](../glossary.md#kamae) and grip
+# Grip and blade
 
 ## In one sentence
 
-A good [構え (かまえ)](../glossary.md#kamae) protects you and threatens the opponent at the same time, and your hands stay relaxed until the moment of the strike.
+To write.
 
 ## The idea
-
-### [構え (かまえ)](../glossary.md#kamae): Stance
-
-構え means "stance" or "posture". It is more than a body position: it also shows that your mind is ready. The usual 構え is [中段の構え (ちゅうだんのかまえ)](../glossary.md#chudan-no-kamae), with the [剣先 (けんせん)](../glossary.md#kensen) toward the opponent's throat.
-
-Keep strength out of the upper body. Then your hands stay flexible and you can move the [竹刀 (しない)](../glossary.md#shinai) well [[imazato-2024, p. 4]](../sources.md#imazato-2024).
 
 ### [手の内 (てのうち)](../glossary.md#tenouchi): Grip control
 
@@ -67,7 +61,9 @@ The opponent's right [小手 (こて)](../glossary.md#kote) is on **your left**.
 
 - [imazato-2024](../sources.md#imazato-2024)
 - [rakushinkan-hasuji](../sources.md#rakushinkan-hasuji)
+- To read: Iwatate Saburo, "Secrets of Shofukan 6: Tenouchi"
+- To read: Tani Katsuhiko, "How to train for blade angles and Tenouchi"
 
 ---
 
-← [2.1 Equipment](../2-basics/01-equipment.md) | [Index](../index.md) | [2.3 Footwork and body](../2-basics/03-footwork-and-body.md) →
+← [2.2 Kamae](../2-body-and-sword/02-kamae.md) | [Index](../index.md) | [2.4 Footwork and the left leg](../2-body-and-sword/04-footwork-and-left-leg.md) →

@@ -16,8 +16,8 @@
 
 ## Sources
 
-None yet. See [sources.md](../sources.md).
+- To read: Iwatate Saburo, "Secrets of Shofukan 1: Reiho"
 
 ---
 
-← [1.2 History](../1-foundations/02-history.md) | [Index](../index.md) | [2.1 Equipment](../2-basics/01-equipment.md) →
+← [1.2 History](../1-foundations/02-history.md) | [Index](../index.md) | [2.1 Equipment](../2-body-and-sword/01-equipment.md) →

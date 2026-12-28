@@ -1,6 +1,6 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [2. Basics](../index.md#2-basics) › 2.3 Footwork and body
+[Kendo studies](../README.md) › [Index](../index.md) › [2. Body and sword](../index.md#2-body-and-sword) › 2.4 Footwork and the left leg
 
-# Footwork and body
+# Footwork and the left leg
 
 ## In one sentence
 
@@ -38,12 +38,12 @@ graph TD
 |---|---|---|
 | [送り足 (おくりあし)](../glossary.md#okuri-ashi) | The right foot leads, the left foot follows at once. The feet do not cross. | The normal step |
 | [歩み足 (あゆみあし)](../glossary.md#ayumi-ashi) | The feet pass each other, as in normal walking. | A large distance |
-| [開き足 (ひらきあし)](../glossary.md#hiraki-ashi) | You step to the side and turn to face the opponent. | Evasion and [応じ技 (おうじわざ)](../4-waza/03-oji-waza.md) |
+| [開き足 (ひらきあし)](../glossary.md#hiraki-ashi) | You step to the side and turn to face the opponent. | Evasion and [応じ技 (おうじわざ)](../5-waza/03-oji-waza.md) |
 | [継ぎ足 (つぎあし)](../glossary.md#tsugi-ashi) | The left foot comes near the right foot before the attack. | More reach, but you are open during the step |
 
 ### [踏み込み足 (ふみこみあし)](../glossary.md#fumikomi-ashi): The stamping step
 
-踏み込み足 is part of the strike, not a way to travel. The right foot moves forward near the floor, then stamps at the moment of the strike. It gives the "body" part of [気剣体一致 (きけんたいいっち)](04-valid-strike.md).
+踏み込み足 is part of the strike, not a way to travel. The right foot moves forward near the floor, then stamps at the moment of the strike. It gives the "body" part of [気剣体一致 (きけんたいいっち)](05-valid-strike.md).
 
 ### The left leg
 
@@ -66,6 +66,10 @@ The left leg is the engine. Keep it ready, like a spring.
 - **Turn to face the opponent:** When the opponent passes you, turn at once and face them.
 - **[体当たり (たいあたり)](../glossary.md#tai-atari), body contact:** At close distance, keep the back straight and the hips stable. Then you keep your balance and can continue the attack.
 
+## Topics to develop
+
+- The height of the left heel
+
 ## In practice
 
 - Move the [剣先 (けんせん)](../glossary.md#kensen), the feet and the body together when you apply pressure [[imazato-2024, p. 6]](../sources.md#imazato-2024).
@@ -82,7 +86,9 @@ The left leg is the engine. Keep it ready, like a spring.
 ## Sources
 
 - [imazato-2024](../sources.md#imazato-2024)
+- To read: Ijima Akira, "Solo footwork"
+- To read: Iwatate Saburo, "Secrets of Shofukan 5: The left foot"
 
 ---
 
-← [2.2 Kamae and grip](../2-basics/02-kamae-and-grip.md) | [Index](../index.md) | [2.4 Valid strike](../2-basics/04-valid-strike.md) →
+← [2.3 Grip and blade](../2-body-and-sword/03-grip-and-blade.md) | [Index](../index.md) | [2.5 Valid strike](../2-body-and-sword/05-valid-strike.md) →

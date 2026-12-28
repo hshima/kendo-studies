@@ -1,4 +1,4 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.3 Ōji waza
+[Kendo studies](../README.md) › [Index](../index.md) › [5. Waza](../index.md#5-waza) › 5.3 Ōji waza
 
 # [応じ技 (おうじわざ)](../glossary.md#oji-waza): Answering an attack
 
@@ -45,7 +45,9 @@ To write.
 
 - [imazato-2024](../sources.md#imazato-2024)
 - [hy-kendo-2024](../sources.md#hy-kendo-2024)
+- To read: Koda Kunihide, "Kendo instructions", parts 4 and 5
+- To read: Chiba Masashi, "Kendo lessons vol. 4: Oji Waza"
 
 ---
 
-← [4.2 Breaking the center](../4-waza/02-breaking-the-center.md) | [Index](../index.md) | [5.1 Keiko](../5-practice/01-keiko.md) →
+← [5.2 Breaking the center](../5-waza/02-breaking-the-center.md) | [Index](../index.md) | [6.1 Ji-geiko](../6-application/01-ji-geiko.md) →

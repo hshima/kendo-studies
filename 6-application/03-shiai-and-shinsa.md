@@ -1,4 +1,4 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [5. Practice](../index.md#5-practice) › 5.3 Shiai and shinsa
+[Kendo studies](../README.md) › [Index](../index.md) › [6. Application](../index.md#6-application) › 6.3 Shiai and shinsa
 
 # [試合 (しあい)](../glossary.md#shiai) and [審査 (しんさ)](../glossary.md#shinsa)
 
@@ -14,8 +14,8 @@
 
 ## Sources
 
-None yet. See [sources.md](../sources.md).
+- To read: Tani Katsuhiko, "The road to higher dan grades", vol. 1 and 2
 
 ---
 
-← [5.2 Kata](../5-practice/02-kata.md) | [Index](../index.md)
+← [6.2 Kata](../6-application/02-kata.md) | [Index](../index.md)

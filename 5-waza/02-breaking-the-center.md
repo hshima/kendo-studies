@@ -1,4 +1,4 @@
-[Kendo studies](../README.md) › [Index](../index.md) › [4. Waza](../index.md#4-waza) › 4.2 Breaking the center
+[Kendo studies](../README.md) › [Index](../index.md) › [5. Waza](../index.md#5-waza) › 5.2 Breaking the center
 
 # Breaking the center
 
@@ -12,7 +12,7 @@ These techniques are part of [仕掛け技 (しかけわざ)](01-shikake-waza.md
 
 ### The two directions
 
-This is the view from your side. See [表 (おもて) and 裏 (うら)](../2-basics/02-kamae-and-grip.md).
+This is the view from your side. See [表 (おもて) and 裏 (うら)](../2-body-and-sword/03-grip-and-blade.md).
 
 | Side | You sweep | Their [竹刀 (しない)](../glossary.md#shinai) goes to | What opens |
 |---|---|---|---|
@@ -97,7 +97,8 @@ To write.
 - [omote-ura-video](../sources.md#omote-ura-video)
 - [haraigote-video](../sources.md#haraigote-video)
 - To find: the AJKF document from the first notes. See [sources.md](../sources.md).
+- To read: Chiba Masashi, "Kendo lessons vol. 3: Shikake waza for Kote and Men"
 
 ---
 
-← [4.1 Shikake waza](../4-waza/01-shikake-waza.md) | [Index](../index.md) | [4.3 Ōji waza](../4-waza/03-oji-waza.md) →
+← [5.1 Shikake waza](../5-waza/01-shikake-waza.md) | [Index](../index.md) | [5.3 Ōji waza](../5-waza/03-oji-waza.md) →
